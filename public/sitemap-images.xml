@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://sunreung-joayo.com/</loc>
+    <image:image>
+      <image:loc>https://sunreung-joayo.com/images/sunreung-joayo-vip-room-01.webp</image:loc>
+      <image:title>선릉 좋아요 VIP 룸 프리미엄 인테리어</image:title>
+      <image:caption>선릉역 도보 3분, 10년 운영 경력의 프리미엄 쩜오 VIP 룸 인테리어. 고급스러운 조명과 세련된 디자인.</image:caption>
+      <image:geo_location>서울, 강남구, 선릉역</image:geo_location>
+      <image:license>https://sunreung-joayo.com/</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://sunreung-joayo.com/images/sunreung-joayo-interior-luxury-01.webp</image:loc>
+      <image:title>선릉 쩜오 고급스러운 실내 인테리어</image:title>
+      <image:caption>선릉 좋아요의 고급 실내 인테리어. 프리미엄 마감재와 세련된 조명 시스템.</image:caption>
+      <image:geo_location>서울, 강남구, 선릉역</image:geo_location>
+      <image:license>https://sunreung-joayo.com/</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://sunreung-joayo.com/images/sunreung-joayo-lounge-area-01.webp</image:loc>
+      <image:title>선릉 좋아요 프라이빗 라운지 공간</image:title>
+      <image:caption>편안한 프라이빗 라운지 공간. 독립된 공간에서 프라이빗하게 즐길 수 있는 선릉 쩜오.</image:caption>
+      <image:geo_location>서울, 강남구, 선릉역</image:geo_location>
+      <image:license>https://sunreung-joayo.com/</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://sunreung-joayo.com/images/sunreung-joayo-premium-space-01.webp</image:loc>
+      <image:title>선릉 쩜오 프리미엄 공간 전경</image:title>
+      <image:caption>선릉 좋아요 프리미엄 공간 전경. 고급스러운 인테리어와 최신 설비.</image:caption>
+      <image:geo_location>서울, 강남구, 선릉역</image:geo_location>
+      <image:license>https://sunreung-joayo.com/</image:license>
+    </image:image>
+    <image:image>
+      <image:loc>https://sunreung-joayo.com/images/sunreung-joayo-private-room-01.webp</image:loc>
+      <image:title>선릉 좋아요 프라이빗 룸 분위기</image:title>
+      <image:caption>선릉 쩜오 프라이빗 룸의 편안한 분위기. 프라이빗한 공간에서 즐기는 프리미엄 서비스.</image:caption>
+      <image:geo_location>서울, 강남구, 선릉역</image:geo_location>
+      <image:license>https://sunreung-joayo.com/</image:license>
+    </image:image>
+  </url>
+</urlset>

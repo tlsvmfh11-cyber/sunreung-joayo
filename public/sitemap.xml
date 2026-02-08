@@ -1,9 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <!-- Main Page -->
   <url>
     <loc>https://sunreung-joayo.com/</loc>
-    <lastmod>2024-02-08</lastmod>
+    <lastmod>2026-02-09T00:00:00+09:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <!-- Images -->
+    <image:image>
+      <image:loc>https://sunreung-joayo.com/images/sunreung-joayo-vip-room-01.webp</image:loc>
+      <image:title>선릉 좋아요 VIP 룸 프리미엄 인테리어</image:title>
+      <image:caption>선릉역 도보 3분 거리 프리미엄 쩜오 VIP 룸</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sunreung-joayo.com/images/sunreung-joayo-interior-luxury-01.webp</image:loc>
+      <image:title>선릉 쩜오 고급스러운 실내 인테리어</image:title>
+      <image:caption>10년 운영 경력의 고급 인테리어</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sunreung-joayo.com/images/sunreung-joayo-lounge-area-01.webp</image:loc>
+      <image:title>선릉 좋아요 프라이빗 라운지 공간</image:title>
+      <image:caption>편안한 프라이빗 공간</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sunreung-joayo.com/images/sunreung-joayo-premium-space-01.webp</image:loc>
+      <image:title>선릉 쩜오 프리미엄 공간 전경</image:title>
+      <image:caption>고급스러운 프리미엄 공간</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sunreung-joayo.com/images/sunreung-joayo-private-room-01.webp</image:loc>
+      <image:title>선릉 좋아요 프라이빗 룸 분위기</image:title>
+      <image:caption>프라이빗 룸의 편안한 분위기</image:caption>
+    </image:image>
   </url>
 </urlset>

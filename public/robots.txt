@@ -1,4 +1,35 @@
+# robots.txt for sunreung-joayo.com
+# SEO Optimized for 선릉 좋아요
+
+# Allow all search engines
 User-agent: *
 Allow: /
+Disallow: /api/
+Disallow: /*.json$
+Disallow: /admin/
 
-Sitemap: /sitemap.xml
+# Crawl-delay for rate limiting
+Crawl-delay: 0
+
+# Specific rules for major search engines
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+
+User-agent: Googlebot-Image
+Allow: /images/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
+
+User-agent: Yeti
+Allow: /
+Disallow: /api/
+
+# Sitemap location
+Sitemap: https://sunreung-joayo.com/sitemap.xml
+Sitemap: https://sunreung-joayo.com/sitemap-images.xml
+
+# Host (preferred domain)
+Host: https://sunreung-joayo.com

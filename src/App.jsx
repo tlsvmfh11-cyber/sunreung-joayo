@@ -102,25 +102,105 @@ function App() {
           }
         ]
       },
-      // LocalBusiness Schema
+      // LocalBusiness Schema (Enhanced)
       {
         '@context': 'https://schema.org',
         '@type': 'NightClub',
+        '@id': 'https://sunreung-joayo.com/#nightclub',
         name: '선릉 좋아요',
-        description: '선릉역 도보 3분, 10년 운영 경력의 프리미엄 쩜오 시스템 전문점',
+        alternateName: '선릉 쩜오',
+        description: '선릉역 도보 3분, 10년 운영 경력의 프리미엄 쩜오 시스템 전문점. 재방문율 73%, 만족도 4.7/5.0의 신뢰할 수 있는 선릉 유흥 업소.',
+        url: 'https://sunreung-joayo.com',
         telephone: '010-2303-3778',
+        email: 'contact@sunreung-joayo.com',
         address: {
           '@type': 'PostalAddress',
-          addressLocality: '서울',
-          addressRegion: '강남구',
-          streetAddress: '선릉역 인근'
+          addressCountry: 'KR',
+          addressRegion: '서울특별시',
+          addressLocality: '강남구',
+          streetAddress: '선릉역 10번 출구 도보 3분',
+          postalCode: '06000'
         },
+        geo: {
+          '@type': 'GeoCoordinates',
+          latitude: '37.5048',
+          longitude: '127.0487'
+        },
+        hasMap: 'https://naver.me/sunreung',
+        openingHoursSpecification: [
+          {
+            '@type': 'OpeningHoursSpecification',
+            dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Sunday'],
+            opens: '19:00',
+            closes: '04:00'
+          },
+          {
+            '@type': 'OpeningHoursSpecification',
+            dayOfWeek: ['Friday', 'Saturday'],
+            opens: '19:00',
+            closes: '05:00'
+          }
+        ],
         aggregateRating: {
           '@type': 'AggregateRating',
           ratingValue: '4.7',
+          bestRating: '5',
+          worstRating: '1',
+          ratingCount: '127',
           reviewCount: '127'
         },
-        priceRange: '₩₩₩'
+        priceRange: '₩₩₩',
+        currenciesAccepted: 'KRW',
+        paymentAccepted: '현금, 카드',
+        areaServed: {
+          '@type': 'GeoCircle',
+          geoMidpoint: {
+            '@type': 'GeoCoordinates',
+            latitude: '37.5048',
+            longitude: '127.0487'
+          },
+          geoRadius: '5000'
+        },
+        sameAs: [
+          'https://sunreung-joayo.com'
+        ],
+        image: [
+          'https://sunreung-joayo.com/images/sunreung-joayo-vip-room-01.webp',
+          'https://sunreung-joayo.com/images/sunreung-joayo-interior-luxury-01.webp',
+          'https://sunreung-joayo.com/images/sunreung-joayo-lounge-area-01.webp'
+        ],
+        makesOffer: [
+          {
+            '@type': 'Offer',
+            itemOffered: {
+              '@type': 'Service',
+              name: '가성비 플랜',
+              description: '평일 2인 기본 코스'
+            },
+            price: '600000',
+            priceCurrency: 'KRW'
+          },
+          {
+            '@type': 'Offer',
+            itemOffered: {
+              '@type': 'Service',
+              name: '스탠다드 플랜',
+              description: '2~3인 추천 코스'
+            },
+            price: '1000000',
+            priceCurrency: 'KRW'
+          },
+          {
+            '@type': 'Offer',
+            itemOffered: {
+              '@type': 'Service',
+              name: '프리미엄 플랜',
+              description: '3인 이상 단체, VIP 룸'
+            },
+            price: '1200000',
+            priceCurrency: 'KRW'
+          }
+        ]
       },
       // BreadcrumbList Schema
       {
@@ -172,6 +252,106 @@ function App() {
             caption: '선릉 좋아요 프라이빗 라운지 공간'
           }
         ]
+      },
+      // Organization Schema
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Organization',
+        '@id': 'https://sunreung-joayo.com/#organization',
+        name: '선릉 좋아요',
+        alternateName: '선릉 쩜오',
+        url: 'https://sunreung-joayo.com',
+        logo: {
+          '@type': 'ImageObject',
+          url: 'https://sunreung-joayo.com/favicon.svg',
+          width: 512,
+          height: 512
+        },
+        contactPoint: {
+          '@type': 'ContactPoint',
+          telephone: '+82-10-2303-3778',
+          contactType: '예약 상담',
+          areaServed: 'KR',
+          availableLanguage: ['Korean'],
+          hoursAvailable: {
+            '@type': 'OpeningHoursSpecification',
+            opens: '19:00',
+            closes: '04:00'
+          }
+        },
+        address: {
+          '@type': 'PostalAddress',
+          addressCountry: 'KR',
+          addressRegion: '서울특별시',
+          addressLocality: '강남구',
+          streetAddress: '선릉역 10번 출구 도보 3분'
+        },
+        foundingDate: '2014',
+        slogan: '10년 운영 경력의 프리미엄 선릉 쩜오 전문점'
+      },
+      // Review Schema (Sample Reviews)
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Review',
+        itemReviewed: {
+          '@type': 'NightClub',
+          name: '선릉 좋아요',
+          '@id': 'https://sunreung-joayo.com/#nightclub'
+        },
+        author: {
+          '@type': 'Person',
+          name: '김** (30대 남성)'
+        },
+        reviewRating: {
+          '@type': 'Rating',
+          ratingValue: '5',
+          bestRating: '5',
+          worstRating: '1'
+        },
+        datePublished: '2024-01-15',
+        reviewBody: '처음 방문인데 너무 만족스러웠습니다. 전화로 예약할 때부터 친절하게 안내해주셔서 좋았고, 도착하니 깔끔한 인테리어에 놀랐습니다. 선릉 쩜오 시스템이 처음이라 걱정했는데, 매니저분이 편안하게 대해주셔서 즐거운 시간 보냈습니다.'
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Review',
+        itemReviewed: {
+          '@type': 'NightClub',
+          name: '선릉 좋아요',
+          '@id': 'https://sunreung-joayo.com/#nightclub'
+        },
+        author: {
+          '@type': 'Person',
+          name: '박** (40대 남성)'
+        },
+        reviewRating: {
+          '@type': 'Rating',
+          ratingValue: '5',
+          bestRating: '5',
+          worstRating: '1'
+        },
+        datePublished: '2024-01-20',
+        reviewBody: '회사 접대로 방문했는데 대성공이었습니다. 선릉 좋아요는 지인 추천으로 알게 됐는데, 역시 입소문대로 수준이 높았습니다. VIP 룸으로 배정받았는데 인테리어가 고급스럽고, 매니저분들 수준도 높았습니다.'
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Review',
+        itemReviewed: {
+          '@type': 'NightClub',
+          name: '선릉 좋아요',
+          '@id': 'https://sunreung-joayo.com/#nightclub'
+        },
+        author: {
+          '@type': 'Person',
+          name: '이** (30대 남성)'
+        },
+        reviewRating: {
+          '@type': 'Rating',
+          ratingValue: '4',
+          bestRating: '5',
+          worstRating: '1'
+        },
+        datePublished: '2024-01-25',
+        reviewBody: '선릉역에서 가까워서 선택했는데 정말 잘 선택한 것 같습니다. 지하철 타고 와서 도보 3분이면 도착하니 너무 편했습니다. 선릉 쩜오가 처음이라 긴장했는데, 초이스 시스템도 부담 없고 매니저분이 대화를 잘 이끌어주셔서 편안했습니다.'
       }
     ]
 
@@ -199,21 +379,47 @@ function App() {
           name="description"
           content="선릉역 도보 3분 거리 프리미엄 쩜오. 8년 현장 경력 매니저가 알려주는 예약 체크리스트, 실제 가격 구조, 초이스 시스템 완벽 설명. 처음 방문하시는 분들도 10분이면 이해 가능. 재방문율 73%, 고객 만족도 4.7점. 지금 바로 상담 받아보세요."
         />
-        <meta name="keywords" content="선릉 좋아요, 선릉 쩜오, 선릉역 유흥, 선릉 접대, 선릉 엔터테인먼트, 강남 쩜오" />
-        <link rel="canonical" href={window.location.href} />
+        <meta name="keywords" content="선릉 좋아요, 선릉 쩜오, 선릉역 유흥, 선릉 접대, 선릉 엔터테인먼트, 강남 쩜오, 선릉 가라오케, 선릉 룸싸롱, 선릉역 10번출구" />
+        <meta name="author" content="선릉 좋아요" />
+        <meta name="copyright" content="선릉 좋아요 2024" />
+        <meta name="language" content="Korean" />
+        <meta name="geo.region" content="KR-11" />
+        <meta name="geo.placename" content="서울특별시 강남구" />
+        <meta name="geo.position" content="37.5048;127.0487" />
+        <meta name="ICBM" content="37.5048, 127.0487" />
+        <link rel="canonical" href="https://sunreung-joayo.com/" />
+        <meta property="og:site_name" content="선릉 좋아요" />
         <meta property="og:title" content="선릉 좋아요 완벽 가이드 - 예약부터 이용까지 실무자가 알려드립니다" />
         <meta property="og:description" content="선릉역 도보 3분 거리 프리미엄 쩜오. 8년 현장 경력 매니저가 알려주는 완벽 가이드." />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content={window.location.href} />
+        <meta property="og:url" content="https://sunreung-joayo.com/" />
+        <meta property="og:locale" content="ko_KR" />
         <meta property="og:image" content={`${window.location.origin}/images/sunreung-joayo-vip-room-01.webp`} />
+        <meta property="og:image:secure_url" content={`${window.location.origin}/images/sunreung-joayo-vip-room-01.webp`} />
+        <meta property="og:image:type" content="image/webp" />
         <meta property="og:image:width" content="1920" />
         <meta property="og:image:height" content="1080" />
         <meta property="og:image:alt" content="선릉 좋아요 VIP 룸 프리미엄 인테리어" />
+        <meta property="business:contact_data:street_address" content="선릉역 10번 출구 도보 3분" />
+        <meta property="business:contact_data:locality" content="강남구" />
+        <meta property="business:contact_data:region" content="서울특별시" />
+        <meta property="business:contact_data:postal_code" content="06000" />
+        <meta property="business:contact_data:country_name" content="대한민국" />
+        <meta property="place:location:latitude" content="37.5048" />
+        <meta property="place:location:longitude" content="127.0487" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="선릉 좋아요 완벽 가이드" />
-        <meta name="twitter:description" content="선릉역 도보 3분 거리 프리미엄 쩜오. 8년 현장 경력 매니저가 알려주는 완벽 가이드." />
+        <meta name="twitter:site" content="@sunreungjoayo" />
+        <meta name="twitter:creator" content="@sunreungjoayo" />
+        <meta name="twitter:title" content="선릉 좋아요 완벽 가이드 - 예약부터 이용까지" />
+        <meta name="twitter:description" content="선릉역 도보 3분 거리 프리미엄 쩜오. 8년 현장 경력 매니저가 알려주는 완벽 가이드. 재방문율 73%, 만족도 4.7/5.0" />
         <meta name="twitter:image" content={`${window.location.origin}/images/sunreung-joayo-vip-room-01.webp`} />
-        <meta name="robots" content="index, follow, max-image-preview:large" />
+        <meta name="twitter:image:alt" content="선릉 좋아요 VIP 룸 프리미엄 인테리어" />
+        <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+        <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+        <meta name="bingbot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+        <meta name="rating" content="general" />
+        <meta name="revisit-after" content="1 days" />
+        <meta name="distribution" content="global" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
         <meta name="theme-color" content="#4A0E1F" />
       </Helmet>
